@@ -1,0 +1,19 @@
+{
+  "name": "绩点计算器",
+  "short_name": "绩点",
+  "description": "课程学分与绩点实时计算，数据只存在本地。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f8fa",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
